@@ -1,0 +1,1159 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Your First Dashboard in 90 Minutes: From Raw Data to Interactive Insights &#8212; Power BI Unlocked: Your 30-Day Career Pivot Blueprint</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'intro';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Think Like a Data Modeler: Building Dashboards That Scale" href="think-like-a-data-modeler%3A-building-dashboards-that-scale.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="#">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Power BI Unlocked: Your 30-Day Career Pivot Blueprint</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1 current active">
+                <a class="reference internal" href="#">
+                    Your First Dashboard in 90 Minutes: From Raw Data to Interactive Insights
+                </a>
+            </li>
+        </ul>
+        <ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="think-like-a-data-modeler%3A-building-dashboards-that-scale.html">Think Like a Data Modeler: Building Dashboards That Scale</a></li>
+<li class="toctree-l1"><a class="reference internal" href="from-learning-to-earning%3A-build-your-portfolio-and-land-the-interview.html">From Learning to Earning: Build Your Portfolio and Land the Interview</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/yourusername/yourbook" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/yourusername/yourbook/edit/main/intro.md" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/yourusername/yourbook/issues/new?title=Issue%20on%20page%20%2Fintro.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/intro.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Your First Dashboard in 90 Minutes: From Raw Data to Interactive Insights</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-youre-building-and-why-it-matters">What You’re Building (And Why It Matters)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#setting-up-your-workspace">Setting Up Your Workspace</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#installing-power-bi-desktop">Installing Power BI Desktop</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#understanding-the-interface-the-2-minute-tour">Understanding the Interface (The 2-Minute Tour)</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#getting-your-data-download-and-first-look">Getting Your Data: Download and First Look</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#importing-and-cleaning-your-data">Importing and Cleaning Your Data</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#connecting-to-your-csv-file">Connecting to Your CSV File</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#power-query-your-data-cleaning-workshop">Power Query: Your Data Cleaning Workshop</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#step-1-set-correct-data-types">Step 1: Set Correct Data Types</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#step-2-add-a-revenue-column">Step 2: Add a Revenue Column</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#step-3-remove-unnecessary-columns">Step 3: Remove Unnecessary Columns</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#step-4-filter-out-incomplete-records">Step 4: Filter Out Incomplete Records</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#building-your-first-visualizations">Building Your First Visualizations</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-1-total-revenue-card">Visualization #1: Total Revenue Card</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-2-revenue-over-time-line-chart">Visualization #2: Revenue Over Time (Line Chart)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-3-top-products-by-revenue-bar-chart">Visualization #3: Top Products by Revenue (Bar Chart)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-4-category-slicer">Visualization #4: Category Slicer</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-5-detailed-transaction-table">Visualization #5: Detailed Transaction Table</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#arranging-your-dashboard-layout">Arranging Your Dashboard Layout</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#adding-a-title-and-context">Adding a Title and Context</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#testing-your-dashboards-interactivity">Testing Your Dashboard’s Interactivity</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#saving-and-publishing-your-work">Saving and Publishing Your Work</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#saving-locally">Saving Locally</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#publishing-to-power-bi-service">Publishing to Power BI Service</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-youve-accomplished-seriously-take-a-moment">What You’ve Accomplished (Seriously, Take a Moment)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#common-issues-and-how-to-fix-them">Common Issues and How to Fix Them</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#your-next-steps-making-this-dashboard-your-own">Your Next Steps: Making This Dashboard Your Own</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wrapping-up-youre-not-a-beginner-anymore">Wrapping Up: You’re Not a Beginner Anymore</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chapter-quiz">Chapter Quiz</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary-and-key-takeaways">Summary and Key Takeaways</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="your-first-dashboard-in-90-minutes-from-raw-data-to-interactive-insights">
+<h1>Your First Dashboard in 90 Minutes: From Raw Data to Interactive Insights<a class="headerlink" href="#your-first-dashboard-in-90-minutes-from-raw-data-to-interactive-insights" title="Link to this heading">#</a></h1>
+<p>Remember that moment when you realized Excel pivot tables had limits? Maybe your manager asked for a dashboard that updates automatically, or you spent hours copying formulas across spreadsheets, thinking “there has to be a better way.” You’re right—there is. And you’re about to discover it.</p>
+<p>Here’s the truth: most Power BI tutorials start with theory. Data modeling concepts. DAX formulas. Relationship cardinality. That’s like teaching someone to drive by starting with engine mechanics. Instead, we’re going to put you in the driver’s seat immediately.</p>
+<p>In the next 90 minutes, you’ll build a complete sales performance dashboard using real e-commerce data—the messy kind, with blank cells and inconsistent formatting, just like what you deal with at work. You’ll transform it into interactive visualizations that respond to clicks, filter dynamically, and actually tell a story. By the end, you’ll have your first portfolio piece and proof that you can absolutely do this.</p>
+<p>Let’s get started.</p>
+<section id="what-youre-building-and-why-it-matters">
+<h2>What You’re Building (And Why It Matters)<a class="headerlink" href="#what-youre-building-and-why-it-matters" title="Link to this heading">#</a></h2>
+<p>You’re creating a sales performance dashboard for an online retail company. This isn’t a toy example—it’s the kind of dashboard that could land on a VP’s desk. Your dashboard will answer:</p>
+<ul class="simple">
+<li><p><strong>Which products drive revenue?</strong> (Bar chart showing top performers)</p></li>
+<li><p><strong>How are sales trending over time?</strong> (Line chart revealing patterns)</p></li>
+<li><p><strong>What’s our key performance at a glance?</strong> (Cards displaying total revenue, orders, customers)</p></li>
+<li><p><strong>How can users explore the data themselves?</strong> (Slicers for filtering by date and category)</p></li>
+<li><p><strong>What are the details behind the numbers?</strong> (Table showing transaction-level data)</p></li>
+</ul>
+<p>This combination of visualizations represents 80% of what you’ll build in real business intelligence work. Master these, and you’re already valuable.</p>
+<div class="tip admonition">
+<p class="admonition-title">Why This Dataset?</p>
+<p>E-commerce data is perfect for learning because everyone understands it—you’ve been a customer. You intuitively know what “revenue per order” means, what seasonal trends look like, and why product categories matter. This familiarity lets you focus on learning Power BI rather than decoding unfamiliar business logic.</p>
+</div>
+</section>
+<section id="setting-up-your-workspace">
+<h2>Setting Up Your Workspace<a class="headerlink" href="#setting-up-your-workspace" title="Link to this heading">#</a></h2>
+<section id="installing-power-bi-desktop">
+<h3>Installing Power BI Desktop<a class="headerlink" href="#installing-power-bi-desktop" title="Link to this heading">#</a></h3>
+<p>Power BI Desktop is free and runs on Windows. If you’re on Mac, you’ll need a Windows virtual machine or Parallels, but the investment is worth it—Power BI is an industry-standard tool.</p>
+<ol class="arabic simple">
+<li><p><strong>Download Power BI Desktop</strong> from Microsoft’s official site: <a class="reference external" href="https://powerbi.microsoft.com/desktop">powerbi.microsoft.com/desktop</a></p></li>
+<li><p><strong>Run the installer</strong> (it’s about 400MB and takes 5-10 minutes)</p></li>
+<li><p><strong>Launch Power BI Desktop</strong> and close any welcome screens</p></li>
+</ol>
+<p>You’ll see a blank canvas. Don’t panic at all the buttons—we’ll introduce each tool exactly when you need it.</p>
+<div class="note admonition">
+<p class="admonition-title">Already Installed?</p>
+<p>Power BI updates monthly with new features. Click the “Help” tab and select “Check for updates” to ensure you’re current. This tutorial uses features available in all 2023+ versions.</p>
+</div>
+</section>
+<section id="understanding-the-interface-the-2-minute-tour">
+<h3>Understanding the Interface (The 2-Minute Tour)<a class="headerlink" href="#understanding-the-interface-the-2-minute-tour" title="Link to this heading">#</a></h3>
+<p>Power BI Desktop has three main views, accessible from the left sidebar:</p>
+<ul class="simple">
+<li><p><strong>Report View</strong> (📊 icon): Where you build visualizations—this is where you’ll spend 80% of your time</p></li>
+<li><p><strong>Data View</strong> (📋 icon): Shows your data in table format, like Excel but read-only</p></li>
+<li><p><strong>Model View</strong> (🔗 icon): Displays relationships between tables—we’ll cover this deeply in Chapter 2</p></li>
+</ul>
+<p>On the right side, you’ll see three critical panels:</p>
+<ul class="simple">
+<li><p><strong>Filters</strong>: Controls what data appears in your visuals</p></li>
+<li><p><strong>Visualizations</strong>: Your toolbox of charts and graphs</p></li>
+<li><p><strong>Fields</strong>: Lists all your data columns (we call them “fields” in Power BI)</p></li>
+</ul>
+<div class="tip admonition">
+<p class="admonition-title">Can’t See a Panel?</p>
+<p>If any panel is missing, go to the “View” tab and check the boxes for “Filters pane,” “Visualizations pane,” and “Fields pane.” These panels can accidentally close, and this checkbox is your rescue.</p>
+</div>
+</section>
+</section>
+<section id="getting-your-data-download-and-first-look">
+<h2>Getting Your Data: Download and First Look<a class="headerlink" href="#getting-your-data-download-and-first-look" title="Link to this heading">#</a></h2>
+<p>We’re using a dataset of 5,000 e-commerce transactions from 2022-2023. It includes order dates, customer IDs, product categories, quantities, prices, and shipping information—real-world messiness included.</p>
+<p><strong>Download the dataset</strong>: <a class="reference internal" href="#"><span class="xref myst">ecommerce_sales_data.csv</span></a> (Right-click → Save As)</p>
+<div class="warning admonition">
+<p class="admonition-title">Dataset Not Loading?</p>
+<p>If the link doesn’t work, create your own practice dataset using this structure in Excel and save as CSV:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>OrderID</p></th>
+<th class="head"><p>OrderDate</p></th>
+<th class="head"><p>CustomerID</p></th>
+<th class="head"><p>Product</p></th>
+<th class="head"><p>Category</p></th>
+<th class="head"><p>Quantity</p></th>
+<th class="head"><p>Price</p></th>
+<th class="head"><p>ShippingCost</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1001</p></td>
+<td><p>2023-01-15</p></td>
+<td><p>C001</p></td>
+<td><p>Laptop</p></td>
+<td><p>Electronics</p></td>
+<td><p>1</p></td>
+<td><p>899.99</p></td>
+<td><p>15.00</p></td>
+</tr>
+<tr class="row-odd"><td><p>1002</p></td>
+<td><p>2023-01-16</p></td>
+<td><p>C002</p></td>
+<td><p>Coffee Maker</p></td>
+<td><p>Home</p></td>
+<td><p>2</p></td>
+<td><p>49.99</p></td>
+<td><p>8.50</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Add 20-30 rows with varying dates, products, and amounts. The messier, the better for learning.</p>
+</div>
+</section>
+<section id="importing-and-cleaning-your-data">
+<h2>Importing and Cleaning Your Data<a class="headerlink" href="#importing-and-cleaning-your-data" title="Link to this heading">#</a></h2>
+<section id="connecting-to-your-csv-file">
+<h3>Connecting to Your CSV File<a class="headerlink" href="#connecting-to-your-csv-file" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p><strong>Click “Get Data”</strong> in the Home tab (it’s the most prominent button—Microsoft knows what you need)</p></li>
+<li><p><strong>Select “Text/CSV”</strong> from the list</p></li>
+<li><p><strong>Navigate to your downloaded file</strong> and click “Open”</p></li>
+</ol>
+<p>You’ll see a preview window. This is your first decision point: “Load” or “Transform Data”?</p>
+<ul class="simple">
+<li><p><strong>Load</strong>: Brings data in as-is (rarely what you want with real data)</p></li>
+<li><p><strong>Transform Data</strong>: Opens Power Query Editor for cleaning (always start here)</p></li>
+</ul>
+<p><strong>Click “Transform Data.”</strong> Welcome to Power Query, your new best friend.</p>
+</section>
+<section id="power-query-your-data-cleaning-workshop">
+<h3>Power Query: Your Data Cleaning Workshop<a class="headerlink" href="#power-query-your-data-cleaning-workshop" title="Link to this heading">#</a></h3>
+<p>Power Query is where messy data becomes analysis-ready. Think of it as Excel’s Power Query on steroids—every transformation you make is recorded as a step, making your cleaning process repeatable and auditable.</p>
+<p>Look at your data. Notice anything wrong? Here’s what I see in typical e-commerce data:</p>
+<ul class="simple">
+<li><p><strong>Date columns imported as text</strong> (Power BI didn’t recognize the format)</p></li>
+<li><p><strong>Price columns might include currency symbols</strong> (text instead of numbers)</p></li>
+<li><p><strong>Blank cells in non-critical fields</strong> (like ShippingCost)</p></li>
+<li><p><strong>Inconsistent category names</strong> (maybe “Electronics” and “electronics” both exist)</p></li>
+</ul>
+<p>Let’s fix these systematically.</p>
+<section id="step-1-set-correct-data-types">
+<h4>Step 1: Set Correct Data Types<a class="headerlink" href="#step-1-set-correct-data-types" title="Link to this heading">#</a></h4>
+<p>Power Query guessed your data types, but it’s often wrong. Here’s how to fix it:</p>
+<ol class="arabic simple">
+<li><p><strong>Click the OrderDate column header</strong></p></li>
+<li><p><strong>Look for the icon next to the column name</strong> (probably “ABC” indicating text)</p></li>
+<li><p><strong>Click the icon and select “Date”</strong> from the dropdown</p></li>
+</ol>
+<div class="important admonition">
+<p class="admonition-title">Why Data Types Matter</p>
+<p>If dates are stored as text, you can’t create time-based calculations or sort chronologically. If prices are text, you can’t sum them. Getting data types right isn’t pedantic—it’s foundational. This is the #1 mistake that breaks dashboards later.</p>
+</div>
+<p>Repeat for other columns:</p>
+<ul class="simple">
+<li><p><strong>Quantity</strong>: Whole Number</p></li>
+<li><p><strong>Price</strong>: Decimal Number (or Fixed Decimal Number)</p></li>
+<li><p><strong>ShippingCost</strong>: Decimal Number</p></li>
+</ul>
+</section>
+<section id="step-2-add-a-revenue-column">
+<h4>Step 2: Add a Revenue Column<a class="headerlink" href="#step-2-add-a-revenue-column" title="Link to this heading">#</a></h4>
+<p>Your dataset has Price and Quantity, but not total revenue per transaction. Let’s calculate it:</p>
+<ol class="arabic simple">
+<li><p><strong>Click “Add Column” tab</strong> at the top</p></li>
+<li><p><strong>Select “Custom Column”</strong></p></li>
+<li><p><strong>Name it “Revenue”</strong></p></li>
+<li><p><strong>Enter this formula</strong>: <code class="docutils literal notranslate"><span class="pre">[Price]</span> <span class="pre">*</span> <span class="pre">[Quantity]</span></code></p></li>
+<li><p><strong>Click OK</strong></p></li>
+</ol>
+<div class="literal-block-wrapper docutils container" id="id1">
+<div class="code-block-caption"><span class="caption-number">Listing 1 </span><span class="caption-text">Power Query M formula for Revenue calculation</span><a class="headerlink" href="#id1" title="Link to this code">#</a></div>
+<div class="highlight-powerquery notranslate"><div class="highlight"><pre><span></span>// Custom Column Formula
+[Price] * [Quantity]
+
+// Power Query automatically wraps this in:
+// Table.AddColumn(PreviousStep, &quot;Revenue&quot;, each [Price] * [Quantity], type number)
+</pre></div>
+</div>
+</div>
+<p>You’ve just created your first calculated column. Notice it appears on the right side of your table with the formula icon—Power Query remembers how it was created.</p>
+</section>
+<section id="step-3-remove-unnecessary-columns">
+<h4>Step 3: Remove Unnecessary Columns<a class="headerlink" href="#step-3-remove-unnecessary-columns" title="Link to this heading">#</a></h4>
+<p>Real datasets often include columns you don’t need. Let’s say your CSV includes an internal “ProcessingNotes” column that’s irrelevant for analysis:</p>
+<ol class="arabic simple">
+<li><p><strong>Right-click the column header</strong></p></li>
+<li><p><strong>Select “Remove”</strong></p></li>
+</ol>
+<div class="tip admonition">
+<p class="admonition-title">Can’t Undo a Mistake?</p>
+<p>See the “Applied Steps” panel on the right? Every transformation is listed there. Click the X next to any step to undo it. This is Power Query’s superpower—your cleaning process is fully transparent and reversible.</p>
+</div>
+</section>
+<section id="step-4-filter-out-incomplete-records">
+<h4>Step 4: Filter Out Incomplete Records<a class="headerlink" href="#step-4-filter-out-incomplete-records" title="Link to this heading">#</a></h4>
+<p>Some orders might have null values in critical fields. Let’s remove rows where Revenue is blank:</p>
+<ol class="arabic simple">
+<li><p><strong>Click the dropdown arrow in the Revenue column header</strong></p></li>
+<li><p><strong>Uncheck “(null)” or “(blank)”</strong></p></li>
+<li><p><strong>Click OK</strong></p></li>
+</ol>
+<p>Your data is now clean. Look at the Applied Steps panel—you’ve created a repeatable cleaning process. If you get a new dataset next month with the same structure, you can refresh it with one click.</p>
+<p><strong>Click “Close &amp; Apply”</strong> in the top-left corner. Power Query closes, and your cleaned data loads into Power BI.</p>
+<div class="note admonition">
+<p class="admonition-title">Where Did My Data Go?</p>
+<p>Your data is now in Power BI’s internal data model. Click the “Data View” icon (📋) on the left sidebar to see it in table format. Notice you can’t edit cells directly—Power BI isn’t Excel. All changes happen in Power Query or through DAX formulas (which we’ll cover in Chapter 2).</p>
+</div>
+</section>
+</section>
+</section>
+<section id="building-your-first-visualizations">
+<h2>Building Your First Visualizations<a class="headerlink" href="#building-your-first-visualizations" title="Link to this heading">#</a></h2>
+<p>Switch back to <strong>Report View</strong> (📊 icon). You’re looking at a blank canvas. This is where the magic happens.</p>
+<section id="visualization-1-total-revenue-card">
+<h3>Visualization #1: Total Revenue Card<a class="headerlink" href="#visualization-1-total-revenue-card" title="Link to this heading">#</a></h3>
+<p>Let’s start simple. You need to show total revenue prominently—it’s the first number any executive wants to see.</p>
+<ol class="arabic simple">
+<li><p><strong>Click the “Card” visualization</strong> in the Visualizations panel (looks like a rectangle with “123”)</p></li>
+<li><p><strong>Drag the “Revenue” field</strong> from the Fields panel into the “Fields” well that appeared</p></li>
+</ol>
+<p>Boom. You have your first visual. It shows the sum of all revenue in your dataset.</p>
+<div class="warning admonition">
+<p class="admonition-title">Visual Not Showing a Number?</p>
+<p>Check the data type of your Revenue field. If it’s showing a count instead of a sum, Power BI thinks it’s text. Go back to Power Query (Home → Transform Data), set Revenue to Decimal Number, and Close &amp; Apply again.</p>
+</div>
+<p><strong>Make it look professional:</strong></p>
+<ol class="arabic simple">
+<li><p><strong>Click the visual to select it</strong></p></li>
+<li><p><strong>Go to the “Format” panel</strong> (paint roller icon in Visualizations)</p></li>
+<li><p><strong>Expand “Callout value”</strong> and increase font size to 40</p></li>
+<li><p><strong>Expand “Category label”</strong> and type “Total Revenue” in the label field</p></li>
+<li><p><strong>Change the color</strong> to your company’s brand color (or a professional blue)</p></li>
+</ol>
+<p>You’ve just created a KPI card. In 30 seconds. Let that sink in.</p>
+</section>
+<section id="visualization-2-revenue-over-time-line-chart">
+<h3>Visualization #2: Revenue Over Time (Line Chart)<a class="headerlink" href="#visualization-2-revenue-over-time-line-chart" title="Link to this heading">#</a></h3>
+<p>Time to show trends. How has revenue changed month by month?</p>
+<ol class="arabic simple">
+<li><p><strong>Click a blank area of the canvas</strong> (to deselect the card)</p></li>
+<li><p><strong>Click the “Line chart” visualization</strong> (looks like a line graph)</p></li>
+<li><p><strong>Drag “OrderDate” to the X-axis well</strong></p></li>
+<li><p><strong>Drag “Revenue” to the Y-axis well</strong></p></li>
+</ol>
+<p>Power BI automatically aggregates your data by date hierarchy (Year → Quarter → Month → Day). You’ll see a line chart appear.</p>
+<div class="tip admonition">
+<p class="admonition-title">Too Much Detail?</p>
+<p>If your line chart looks spiky with daily data, click the dropdown arrow next to “OrderDate” in the X-axis well and select “Month” instead of “Date.” This aggregates to monthly totals, revealing clearer trends.</p>
+</div>
+<p><strong>Enhance the visual:</strong></p>
+<ol class="arabic simple">
+<li><p><strong>Format the Y-axis</strong>: Go to Format panel → Y-axis → Display units → “Thousands” (shows <span class="math notranslate nohighlight">\(45K instead of \)</span>45,000)</p></li>
+<li><p><strong>Add data labels</strong>: Format panel → Data labels → Turn on</p></li>
+<li><p><strong>Resize the visual</strong>: Drag the corners to make it wider—line charts need horizontal space</p></li>
+</ol>
+<p>Now you can see seasonality, growth trends, or concerning dips. This is where data starts telling stories.</p>
+</section>
+<section id="visualization-3-top-products-by-revenue-bar-chart">
+<h3>Visualization #3: Top Products by Revenue (Bar Chart)<a class="headerlink" href="#visualization-3-top-products-by-revenue-bar-chart" title="Link to this heading">#</a></h3>
+<p>Which products make you the most money? Let’s find out.</p>
+<ol class="arabic simple">
+<li><p><strong>Click a blank area</strong></p></li>
+<li><p><strong>Select “Clustered bar chart”</strong> (horizontal bars)</p></li>
+<li><p><strong>Drag “Product” to the Y-axis well</strong></p></li>
+<li><p><strong>Drag “Revenue” to the X-axis well</strong></p></li>
+</ol>
+<p>You’ll see all products listed. But there might be 50+ products—too many for a clear visual.</p>
+<p><strong>Filter to Top 10:</strong></p>
+<ol class="arabic simple">
+<li><p><strong>Click the visual</strong></p></li>
+<li><p><strong>Find the “Filters” panel</strong> on the right</p></li>
+<li><p><strong>Expand the “Product” filter</strong> (it should already be there)</p></li>
+<li><p><strong>Change filter type to “Top N”</strong></p></li>
+<li><p><strong>Set “Show items” to “Top 10”</strong></p></li>
+<li><p><strong>Set “By value” to “Revenue”</strong></p></li>
+<li><p><strong>Click “Apply filter”</strong></p></li>
+</ol>
+<p>Now you’re showing only the top 10 revenue-generating products. This is the kind of insight that drives business decisions.</p>
+<div class="literal-block-wrapper docutils container" id="id2">
+<div class="code-block-caption"><span class="caption-number">Listing 2 </span><span class="caption-text">What your filter settings should look like</span><a class="headerlink" href="#id2" title="Link to this code">#</a></div>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Filter type: Top N
+Show items: Top 10
+By value: Revenue (Sum)
+</pre></div>
+</div>
+</div>
+<p><strong>Pro tip</strong>: Sort the bars by clicking the “…” menu in the top-right of the visual and selecting “Sort axis” → “Sort by Revenue.”</p>
+</section>
+<section id="visualization-4-category-slicer">
+<h3>Visualization #4: Category Slicer<a class="headerlink" href="#visualization-4-category-slicer" title="Link to this heading">#</a></h3>
+<p>Slicers are interactive filters that let dashboard users explore data themselves. Let’s add one for product categories.</p>
+<ol class="arabic simple">
+<li><p><strong>Click a blank area</strong></p></li>
+<li><p><strong>Select “Slicer” visualization</strong> (looks like a funnel)</p></li>
+<li><p><strong>Drag “Category” field to the “Field” well</strong></p></li>
+</ol>
+<p>You’ll see a list of categories with checkboxes. Click one—watch every other visual on your page update instantly. This is the interactivity that makes Power BI powerful.</p>
+<div class="tip admonition">
+<p class="admonition-title">Slicer Looking Ugly?</p>
+<p>Format it: Format panel → Slicer settings → Style → “Tile” instead of “List.” This creates clickable buttons instead of checkboxes, which looks more modern and professional.</p>
+</div>
+</section>
+<section id="visualization-5-detailed-transaction-table">
+<h3>Visualization #5: Detailed Transaction Table<a class="headerlink" href="#visualization-5-detailed-transaction-table" title="Link to this heading">#</a></h3>
+<p>Sometimes users need to see the raw data behind the numbers. Let’s add a table.</p>
+<ol class="arabic simple">
+<li><p><strong>Click a blank area</strong></p></li>
+<li><p><strong>Select “Table” visualization</strong></p></li>
+<li><p><strong>Drag these fields to the “Columns” well</strong>: OrderDate, Product, Category, Quantity, Price, Revenue</p></li>
+</ol>
+<p>You now have a detailed table showing individual transactions. Users can click column headers to sort, and it filters when they use your slicer.</p>
+<p><strong>Make it readable:</strong></p>
+<ol class="arabic simple">
+<li><p><strong>Format panel → Grid → Text size → 10</strong> (smaller font fits more data)</p></li>
+<li><p><strong>Turn on “Banded rows”</strong> (alternating row colors improve readability)</p></li>
+<li><p><strong>Resize columns</strong> by dragging the borders in the column headers</p></li>
+</ol>
+</section>
+</section>
+<section id="arranging-your-dashboard-layout">
+<h2>Arranging Your Dashboard Layout<a class="headerlink" href="#arranging-your-dashboard-layout" title="Link to this heading">#</a></h2>
+<p>You have five visuals floating on a canvas. Let’s arrange them like a professional dashboard.</p>
+<p><strong>Best practice layout:</strong></p>
+<ul class="simple">
+<li><p><strong>Top row</strong>: KPI cards (you have one; consider adding “Total Orders” and “Average Order Value” cards using the same method)</p></li>
+<li><p><strong>Second row</strong>: Your line chart (wide, taking 60% of width) and bar chart (40% of width)</p></li>
+<li><p><strong>Third row</strong>: Slicer on the left (20% width), table on the right (80% width)</p></li>
+</ul>
+<p>Drag visuals to position them. Use the alignment guides that appear (dotted lines) to keep things tidy.</p>
+<div class="important admonition">
+<p class="admonition-title">Dashboard Design Philosophy</p>
+<p>The most important metrics go top-left (where eyes naturally land). Detail and interactivity go bottom-right. This “F-pattern” layout matches how people read screens. Your dashboard should answer “What happened?” (cards), “Why?” (charts), and “Show me details” (table) in that order.</p>
+</div>
+<section id="adding-a-title-and-context">
+<h3>Adding a Title and Context<a class="headerlink" href="#adding-a-title-and-context" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p><strong>Home tab → Text box</strong> (or Insert → Text box in newer versions)</p></li>
+<li><p><strong>Type your title</strong>: “Sales Performance Dashboard”</p></li>
+<li><p><strong>Format it</strong>: Font size 24, bold, dark color</p></li>
+<li><p><strong>Add a subtitle</strong>: “Last updated: [Current Date] | Data source: E-commerce transactions 2022-2023”</p></li>
+</ol>
+<p>Context matters. Users should always know what they’re looking at and when the data was last refreshed.</p>
+</section>
+</section>
+<section id="testing-your-dashboards-interactivity">
+<h2>Testing Your Dashboard’s Interactivity<a class="headerlink" href="#testing-your-dashboards-interactivity" title="Link to this heading">#</a></h2>
+<p>Click different categories in your slicer. Watch the magic:</p>
+<ul class="simple">
+<li><p><strong>Revenue card updates</strong> to show only that category’s revenue</p></li>
+<li><p><strong>Line chart recalculates</strong> to show that category’s trend</p></li>
+<li><p><strong>Bar chart re-ranks</strong> top products within that category</p></li>
+<li><p><strong>Table filters</strong> to show only those transactions</p></li>
+</ul>
+<p>This is cross-filtering, and it happened automatically. You didn’t write any code to connect these visuals—Power BI understood that they share the same data source.</p>
+<div class="warning admonition">
+<p class="admonition-title">Visual Not Filtering?</p>
+<p>If a visual doesn’t respond to your slicer, check the “Edit interactions” feature:</p>
+<ol class="arabic simple">
+<li><p>Click your slicer</p></li>
+<li><p>Format tab → Edit interactions</p></li>
+<li><p>Icons appear on other visuals—ensure they show a filter icon (funnel), not a “None” icon (circle with slash)</p></li>
+</ol>
+</div>
+</section>
+<section id="saving-and-publishing-your-work">
+<h2>Saving and Publishing Your Work<a class="headerlink" href="#saving-and-publishing-your-work" title="Link to this heading">#</a></h2>
+<section id="saving-locally">
+<h3>Saving Locally<a class="headerlink" href="#saving-locally" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p><strong>File → Save As</strong></p></li>
+<li><p><strong>Choose a location</strong> (I recommend creating a “PowerBI Projects” folder)</p></li>
+<li><p><strong>Name it</strong>: “Sales_Dashboard_v1.pbix”</p></li>
+</ol>
+<p>The .pbix file contains everything: your data, transformations, and visualizations. You can email it, back it up, or open it on another computer with Power BI Desktop installed.</p>
+</section>
+<section id="publishing-to-power-bi-service">
+<h3>Publishing to Power BI Service<a class="headerlink" href="#publishing-to-power-bi-service" title="Link to this heading">#</a></h3>
+<p>Power BI Service is the cloud platform where dashboards live online, refresh automatically, and get shared with stakeholders. Publishing is how your work reaches the world.</p>
+<div class="note admonition">
+<p class="admonition-title">Prerequisites for Publishing</p>
+<p>You need a Power BI account (free or Pro). If you have a work email, your organization might already provide one. Otherwise, sign up for a free account at <a class="reference external" href="https://app.powerbi.com">app.powerbi.com</a>.</p>
+</div>
+<ol class="arabic simple">
+<li><p><strong>Click “Publish”</strong> in the Home tab</p></li>
+<li><p><strong>Sign in</strong> to your Power BI account</p></li>
+<li><p><strong>Select a workspace</strong> (choose “My workspace” for personal projects)</p></li>
+<li><p><strong>Click “Select”</strong></p></li>
+</ol>
+<p>After a few seconds, you’ll see “Success!” with a link to view your dashboard online.</p>
+<p><strong>Click the link.</strong> Your dashboard opens in a web browser—no Power BI Desktop needed. You can now share this URL with colleagues, embed it in websites, or view it on mobile devices.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Understanding Desktop vs. Service</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Power BI Desktop</strong> (the app you just used):</p>
+<ul class="simple">
+<li><p class="sd-card-text">Where you BUILD dashboards</p></li>
+<li><p class="sd-card-text">Runs on your computer</p></li>
+<li><p class="sd-card-text">Free forever</p></li>
+<li><p class="sd-card-text">Works with local files</p></li>
+</ul>
+<p class="sd-card-text"><strong>Power BI Service</strong> (the website):</p>
+<ul class="simple">
+<li><p class="sd-card-text">Where you SHARE dashboards</p></li>
+<li><p class="sd-card-text">Runs in the cloud</p></li>
+<li><p class="sd-card-text">Free tier available, Pro tier for collaboration</p></li>
+<li><p class="sd-card-text">Enables scheduled data refresh, mobile apps, and embedding</p></li>
+</ul>
+<p class="sd-card-text">Think of Desktop as Microsoft Word, and Service as SharePoint or Google Docs. You create in one, collaborate in the other.</p>
+</div>
+</details></section>
+</section>
+<section id="what-youve-accomplished-seriously-take-a-moment">
+<h2>What You’ve Accomplished (Seriously, Take a Moment)<a class="headerlink" href="#what-youve-accomplished-seriously-take-a-moment" title="Link to this heading">#</a></h2>
+<p>In 90 minutes, you’ve:</p>
+<p>✅ Installed and navigated Power BI Desktop<br />
+✅ Connected to a CSV file and cleaned messy data in Power Query<br />
+✅ Created five different visualization types that work together<br />
+✅ Built interactive filtering that responds to user clicks<br />
+✅ Published a dashboard to the cloud that anyone can access</p>
+<p>This is your first portfolio piece. Take a screenshot. Save the .pbix file. You now have proof that you can do business intelligence work.</p>
+<p>More importantly, you’ve learned the entire Power BI workflow: <strong>Get Data → Transform → Visualize → Publish</strong>. Every dashboard you build, from simple to complex, follows these same steps.</p>
+</section>
+<section id="common-issues-and-how-to-fix-them">
+<h2>Common Issues and How to Fix Them<a class="headerlink" href="#common-issues-and-how-to-fix-them" title="Link to this heading">#</a></h2>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">My visuals show “Blank” or no data</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Cause</strong>: Usually a data type issue or a filter removing all data.</p>
+<p class="sd-card-text"><strong>Solution</strong>:</p>
+<ol class="arabic simple">
+<li><p class="sd-card-text">Check your data types in Power Query (Transform Data → check column headers)</p></li>
+<li><p class="sd-card-text">Look at the Filters panel—is something accidentally filtering out all rows?</p></li>
+<li><p class="sd-card-text">Click the visual → “…” menu → “See records” to view the underlying data</p></li>
+</ol>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Power BI is slow or crashing</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Cause</strong>: Large datasets (100,000+ rows) or too many visuals on one page.</p>
+<p class="sd-card-text"><strong>Solution</strong>:</p>
+<ol class="arabic simple">
+<li><p class="sd-card-text">Reduce data: Do you need every transaction, or can you aggregate to daily/monthly summaries?</p></li>
+<li><p class="sd-card-text">Limit visuals: 8-10 visuals per page is ideal; create multiple pages if needed</p></li>
+<li><p class="sd-card-text">Close other applications: Power BI is memory-intensive</p></li>
+</ol>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">My published dashboard shows old data</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Cause</strong>: Power BI Service doesn’t automatically refresh data—it shows a snapshot from when you published.</p>
+<p class="sd-card-text"><strong>Solution</strong>:</p>
+<ul class="simple">
+<li><p class="sd-card-text">Manual: Click “Refresh now” in Power BI Service</p></li>
+<li><p class="sd-card-text">Automatic: Set up scheduled refresh (requires Power BI Pro and a data gateway for local files)</p></li>
+<li><p class="sd-card-text">We’ll cover data refresh strategies in Chapter 6</p></li>
+</ul>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">I can’t find a feature mentioned in this chapter</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Cause</strong>: Power BI’s interface changes with monthly updates.</p>
+<p class="sd-card-text"><strong>Solution</strong>:</p>
+<ol class="arabic simple">
+<li><p class="sd-card-text">Use the search bar (Alt+Q) and type the feature name</p></li>
+<li><p class="sd-card-text">Check the “…” menu in the top-right of panels—features often hide there</p></li>
+<li><p class="sd-card-text">Ensure you’re in the correct view (Report/Data/Model)</p></li>
+</ol>
+</div>
+</details></section>
+<section id="your-next-steps-making-this-dashboard-your-own">
+<h2>Your Next Steps: Making This Dashboard Your Own<a class="headerlink" href="#your-next-steps-making-this-dashboard-your-own" title="Link to this heading">#</a></h2>
+<p>Don’t just follow along—make this dashboard yours. Here are three challenges that will cement your learning:</p>
+<p><strong>Challenge 1: Add Two More KPI Cards</strong></p>
+<p>Create cards for:</p>
+<ul class="simple">
+<li><p>Total number of orders (use COUNT of OrderID)</p></li>
+<li><p>Average order value (Revenue divided by number of orders)</p></li>
+</ul>
+<p>Hint: For average order value, you’ll need to create a measure in Chapter 2’s style, or use a calculated column dividing Revenue by Quantity.</p>
+<p><strong>Challenge 2: Create a Category Breakdown</strong></p>
+<p>Add a pie chart or donut chart showing revenue distribution by category. Which category dominates your sales?</p>
+<p><strong>Challenge 3: Add a Date Slicer</strong></p>
+<p>Instead of (or in addition to) the category slicer, add a date range slicer:</p>
+<ol class="arabic simple">
+<li><p>Use the “Slicer” visual</p></li>
+<li><p>Add OrderDate to it</p></li>
+<li><p>Format panel → Slicer settings → Style → “Between” (creates a date range selector)</p></li>
+</ol>
+<p>This lets users filter to specific time periods, like “Show me Q4 2023 only.”</p>
+<div class="tip admonition">
+<p class="admonition-title">Share Your Work!</p>
+<p>Post your dashboard screenshot on LinkedIn with the caption “Just built my first Power BI dashboard in 90 minutes!” Tag #PowerBI and #DataAnalytics. You’ll be surprised how many people engage—and recruiters notice these posts.</p>
+</div>
+</section>
+<section id="wrapping-up-youre-not-a-beginner-anymore">
+<h2>Wrapping Up: You’re Not a Beginner Anymore<a class="headerlink" href="#wrapping-up-youre-not-a-beginner-anymore" title="Link to this heading">#</a></h2>
+<p>Let’s address the elephant in the room: you might feel like you just followed instructions without truly understanding everything. That’s normal and actually good.</p>
+<p>Learning BI tools isn’t like learning math, where you must understand theory before applying it. It’s like learning to cook—you follow a recipe first, then gradually understand why you sauté onions before adding tomatoes, or why you season in layers.</p>
+<p>You’ve now tasted what Power BI can do. You have context for the concepts we’ll explore in upcoming chapters. When we discuss data modeling in Chapter 2, you’ll understand why because you’ve seen how visuals filter each other. When we cover DAX in Chapter 3, you’ll appreciate it because you’ve wanted to calculate metrics beyond simple sums.</p>
+<p>The dashboard you built today is functional but basic. It works with a single table of data, and your calculations are simple aggregations. But here’s the thing: 90% of Power BI users never progress beyond this level. They build functional dashboards that solve real problems.</p>
+<p>You’re already in the game.</p>
+</section>
+<section id="chapter-quiz">
+<h2>Chapter Quiz<a class="headerlink" href="#chapter-quiz" title="Link to this heading">#</a></h2>
+<p>Test your understanding with these questions. Be honest—the goal is learning, not perfection.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Question 1: What’s the difference between Power BI Desktop and Power BI Service?</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Answer</strong>: Desktop is the application where you build dashboards (runs on your computer, free). Service is the cloud platform where you publish and share dashboards (runs online, requires an account). Think of Desktop as your workshop, Service as your showroom.</p>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Question 2: Why do we use “Transform Data” instead of “Load” when importing files?</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Answer</strong>: “Transform Data” opens Power Query Editor, letting you clean data before it enters Power BI. Real-world data always needs cleaning (wrong data types, blanks, formatting issues). “Load” brings data in as-is, which creates problems later. Always transform first.</p>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Question 3: What happens when you click a slicer on your dashboard?</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Answer</strong>: All connected visuals filter to show only data matching your selection. This is called cross-filtering. Power BI automatically creates these connections when visuals use the same data source. You can control this behavior with “Edit interactions.”</p>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Question 4: Your line chart shows daily data and looks too spiky. How do you fix it?</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Answer</strong>: Click the dropdown arrow next to your date field in the X-axis well and select a higher level of the date hierarchy (Month or Quarter instead of Date). This aggregates data, smoothing trends and revealing patterns.</p>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Question 5: You added a new column in Power Query but don’t see it in your visuals. What went wrong?</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Answer</strong>: You forgot to click “Close &amp; Apply” in Power Query Editor. Changes in Power Query don’t affect your report until you apply them. Always close and apply after making transformations.</p>
+</div>
+</details></section>
+<section id="summary-and-key-takeaways">
+<h2>Summary and Key Takeaways<a class="headerlink" href="#summary-and-key-takeaways" title="Link to this heading">#</a></h2>
+<p><strong>The Power BI Workflow</strong>:</p>
+<ol class="arabic simple">
+<li><p><strong>Get Data</strong>: Connect to files, databases, or online sources</p></li>
+<li><p><strong>Transform</strong>: Clean and shape data in Power Query</p></li>
+<li><p><strong>Model</strong>: Create relationships between tables (Chapter 2)</p></li>
+<li><p><strong>Visualize</strong>: Build charts and dashboards</p></li>
+<li><p><strong>Publish</strong>: Share via Power BI Service</p></li>
+</ol>
+<p><strong>Essential Visualizations You’ve Mastered</strong>:</p>
+<ul class="simple">
+<li><p><strong>Cards</strong>: Show single KPI values prominently</p></li>
+<li><p><strong>Line charts</strong>: Reveal trends over time</p></li>
+<li><p><strong>Bar charts</strong>: Compare categories or items</p></li>
+<li><p><strong>Slicers</strong>: Enable user interactivity</p></li>
+<li><p><strong>Tables</strong>: Provide detailed data views</p></li>
+</ul>
+<p><strong>Power Query Fundamentals</strong>:</p>
+<ul class="simple">
+<li><p>Always check and fix data types first</p></li>
+<li><p>Every transformation is recorded as a step (reversible)</p></li>
+<li><p>Calculated columns are created here, not in Report view</p></li>
+<li><p>“Close &amp; Apply” commits your changes</p></li>
+</ul>
+<p><strong>Critical Success Factors</strong>:</p>
+<ul class="simple">
+<li><p>Data types must be correct (dates as dates, numbers as numbers)</p></li>
+<li><p>Cross-filtering creates dashboard interactivity automatically</p></li>
+<li><p>Desktop is for building, Service is for sharing</p></li>
+<li><p>Professional dashboards follow the F-pattern layout (important info top-left)</p></li>
+</ul>
+<hr class="docutils" />
+<p><strong>Next Chapter Preview</strong>: Think Like a Data Modeler: Building Dashboards That Scale</p>
+<p>You’ve built a dashboard with one table of data, but real business intelligence involves multiple tables—customers, products, orders, and more. Chapter 2 reveals why relationships between tables matter and how to model data properly. You’ll also discover DAX (Data Analysis Expressions), the formula language that transforms basic sums into dynamic, context-aware calculations.</p>
+<p>Your current dashboard shows total revenue. Next chapter, you’ll calculate year-over-year growth, customer lifetime value, and running totals—metrics that respond intelligently to user selections. The difference between amateur and professional dashboards isn’t prettier charts; it’s smarter data modeling. Let’s level up.</p>
+</section>
+<div class="toctree-wrapper compound">
+</div>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="right-next"
+       href="think-like-a-data-modeler%3A-building-dashboards-that-scale.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Think Like a Data Modeler: Building Dashboards That Scale</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-youre-building-and-why-it-matters">What You’re Building (And Why It Matters)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#setting-up-your-workspace">Setting Up Your Workspace</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#installing-power-bi-desktop">Installing Power BI Desktop</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#understanding-the-interface-the-2-minute-tour">Understanding the Interface (The 2-Minute Tour)</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#getting-your-data-download-and-first-look">Getting Your Data: Download and First Look</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#importing-and-cleaning-your-data">Importing and Cleaning Your Data</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#connecting-to-your-csv-file">Connecting to Your CSV File</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#power-query-your-data-cleaning-workshop">Power Query: Your Data Cleaning Workshop</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#step-1-set-correct-data-types">Step 1: Set Correct Data Types</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#step-2-add-a-revenue-column">Step 2: Add a Revenue Column</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#step-3-remove-unnecessary-columns">Step 3: Remove Unnecessary Columns</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#step-4-filter-out-incomplete-records">Step 4: Filter Out Incomplete Records</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#building-your-first-visualizations">Building Your First Visualizations</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-1-total-revenue-card">Visualization #1: Total Revenue Card</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-2-revenue-over-time-line-chart">Visualization #2: Revenue Over Time (Line Chart)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-3-top-products-by-revenue-bar-chart">Visualization #3: Top Products by Revenue (Bar Chart)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-4-category-slicer">Visualization #4: Category Slicer</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#visualization-5-detailed-transaction-table">Visualization #5: Detailed Transaction Table</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#arranging-your-dashboard-layout">Arranging Your Dashboard Layout</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#adding-a-title-and-context">Adding a Title and Context</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#testing-your-dashboards-interactivity">Testing Your Dashboard’s Interactivity</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#saving-and-publishing-your-work">Saving and Publishing Your Work</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#saving-locally">Saving Locally</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#publishing-to-power-bi-service">Publishing to Power BI Service</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-youve-accomplished-seriously-take-a-moment">What You’ve Accomplished (Seriously, Take a Moment)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#common-issues-and-how-to-fix-them">Common Issues and How to Fix Them</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#your-next-steps-making-this-dashboard-your-own">Your Next Steps: Making This Dashboard Your Own</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wrapping-up-youre-not-a-beginner-anymore">Wrapping Up: You’re Not a Beginner Anymore</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chapter-quiz">Chapter Quiz</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary-and-key-takeaways">Summary and Key Takeaways</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By LiquidBooks AI
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
